@@ -57,7 +57,7 @@ if ($ShowOutput) {
     Write-Host("=" * $Host.UI.RawUI.WindowSize.Width)
 }
 else {
-    Write-Host("Running pytest with coverage (output will be hidden)")
+    Write-Host("Running pytest with coverage (output will be hidden, use `-ShowOutput $True` to show)")
     . uv run coverage run -m pytest  *> $tempFilePath
     $ec = $?
 }
