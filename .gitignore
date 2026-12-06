@@ -424,3 +424,27 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+## Project Specifics
+
+# pgdata folder
+**/pgdata/
+# temp folder
+**/temp/
+# pgpass
+**/.pgpass
+# pytest 
+.coverage
+# backup
+**/backup
+**/.working/
+
+# ignore sphinx output
+docs/build
+
+# Windows Installer files from build outputs
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp

@@ -1,10 +1,10 @@
 # post-quantum-encryption-python
 
-post quantum encryption in python
+With the concern that quantum computers on the one hand can factor to find large primes quickly (too quickly for the purposes of cryptography) and AI on the other hand may or many not having solved [P vs. NP](https://en.wikipedia.org/wiki/P_versus_NP_problem) or the [Riemann Hypothesis](https://en.wikipedia.org/wiki/Riemann_hypothesis) which is about predicting the distribution of primes computer scientists and those who depend on them are justifiably concerned.
+
+Fear not. Smart people have been working on alternative `Post Quantum Encryption` e.g., identifing mathmatical problems that are not aminable to being cracked by quantum computing or overly dependant on random numbers (these can't be eleminiated but the most worrying aspects can be addressed).
+
+Most programming lanagauges, have standards based cypher suites that use different kinds of math thought to be resistant, it turns out these have been around for quite a while, are proven, and available to most useful programming languages. Most of the serious implementations are written in RUST and so are memory safe and more likely to be provable correct and then made available via interfaces to other programming languages such as PYTHON
 
 See: [Cryptography](https://pypi.org/project/cryptography/)
 
-
-https://www.google.com/search?q=%28variable%29+private_key%3A+MLKEM768PrivateKey+python+what+is+the+type+and+properties&rlz=1C1OZZY_enUS1167US1167&oq=%28variable%29+private_key%3A+MLKEM768PrivateKey+python+what+is+the+type+and+properties&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCTEzNjAxajBqOagCBrACAfEFk_Xd5a7j1iY&sourceid=chrome&source=chrome.ob&ie=UTF-8&mstk=AUtExfA5GsTcjCyQ5sTKRkZg5ZAFAEZAhrDQpCjE10V6k3OouaDVRB6sT3saRQTqCP5zKavrIz0mTrax3KsHnPS1hXwDw_xsng-PrbfCzs-SjgDxZdkAbzAd07WWWUAsb44OlNK1AnyRHaiyVgXyXqh99Y0AZInanNUV2naKeugnY6P_cQ4n2eJkWYbnP6QQIn6Ue8RJ-eD51VlvqjU8YtgNxO38KRgLgNs9OyxV8NlLMDlKA1WE9hqCObx3I1vAfgpMaFNoasmckaPvCqkpgxyWtF_tWMC5gD6VmACJIhVS41qT-ZKqmiUApPeiSh6O63RLuB4qwSx35re-iw&csuir=1&aioh=3&aep=154&mtid=7J8Ua8_oL-nP0PEPwIK6yAo&udm=50#aof=1
-
-Horrible.
