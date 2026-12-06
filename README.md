@@ -8,3 +8,32 @@ Most programming lanagauges, have standards based cypher suites that use differe
 
 See: [Cryptography](https://pypi.org/project/cryptography/)
 
+## Why this code?
+
+I found the documentation a bit ...
+
+So I wrote a wrapper I could use relatively friction free for my use cases, with unit tests and documentation.
+
+It is [MIT](./LICENSE) so have at it. Pull requests and bug reports welcome.
+
+## Unit Tests
+
+```powershell
+uv sync
+.venv\scripts\activate.ps1
+.\test_all.ps1 -showOutput $True
+```
+
+* [Unit Test Code](tests\test_crypto.py)
+
+See the unit tests of how to use each of the methods on the library `PostQuantum`
+
+## Generate documentation
+
+```powershell
+uv sync
+.\make.ps1 clean
+.\make.ps1 html
+start docs\build\html\index.html
+```
+
